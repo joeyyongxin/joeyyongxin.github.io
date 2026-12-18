@@ -262,3 +262,6 @@ h2{font-size:clamp(36px,4.5vw,55px);font-weight:500;letter-spacing:-.065em;line-
 .footer-inner { font-size: 12px; }
 .contact-section .social-links { font-size: 12px; }
 .site-footer a:focus-visible, .experience-link a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+/* Preserve readable light text on the dark skills panel */
+.skills-section .skill-group h3, .skills-section .education-list h3, .skills-section .education-item h4, .skills-section .education-item p, .skills-section .skill-pills span { color: #eee; }
