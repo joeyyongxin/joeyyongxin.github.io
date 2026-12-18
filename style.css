@@ -239,3 +239,26 @@ h2{font-size:clamp(36px,4.5vw,55px);font-weight:500;letter-spacing:-.065em;line-
     grid-column: 1;
   }
 }
+
+
+/* Readability, contrast, and touch target refinements */
+:root { --accent: #b13a1d; --muted: #4f4f4f; --soft: #555; }
+.muted-heading { color: #555; }
+.eyebrow, .nav-links, .pill, .meta-label, .section-count, .site-footer, .signal-label { font-size: 12px; }
+.text-link, .hero-meta strong, .signal-inner span:not(.signal-label), .project-stack, .experience-date { font-size: 13px; }
+.mono-label { font-size: 10px; }
+.meta-label, .signal-label, .section-count, .site-footer, .experience-date, .repo-index, .repo-owner, .role-tag, .skill-group h3, .education-list h3, .skill-pills span, .education-item h4, .education-item p, .social-links { color: #555; }
+.experience-date small, .volunteer-section p span { color: #555; font-size: 11px; }
+.company { font-size: 13px; }
+.experience-main ul, .detail-block p, .skills-intro > p:not(.eyebrow), .volunteer-section p:not(.eyebrow), .contact-inner > p:not(.eyebrow) { font-size: 13px; }
+.skill-group h3, .education-list h3 { font-size: 12px; }
+.education-item h4, .education-item p, .skill-pills span, .social-links { font-size: 12px; }
+.repo-index, .role-tag { font-size: 12px; }
+.repo-footer a, .nav-links a, .text-link, .social-links a, .experience-link a { min-height: 44px; display: inline-flex; align-items: center; }
+.menu-toggle { min-width: 44px; min-height: 44px; }
+.repo-footer { align-items: center; }
+.repo-footer a { padding: 8px 0; }
+.project-note { margin-bottom: 0 !important; color: #4f4f4f; }
+.footer-inner { font-size: 12px; }
+.contact-section .social-links { font-size: 12px; }
+.site-footer a:focus-visible, .experience-link a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
